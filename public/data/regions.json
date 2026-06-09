@@ -1,0 +1,54 @@
+{
+    "provinces": [
+        {
+            "id": "1",
+            "name": "DKI Jakarta",
+            "cities": ["Jakarta Pusat", "Jakarta Utara", "Jakarta Barat", "Jakarta Selatan", "Jakarta Timur"]
+        },
+        {
+            "id": "2",
+            "name": "Jawa Barat",
+            "cities": ["Bandung", "Bekasi", "Depok", "Bogor", "Cirebon", "Sukabumi", "Tasikmalaya"]
+        },
+        {
+            "id": "3",
+            "name": "Jawa Tengah",
+            "cities": ["Semarang", "Surakarta", "Magelang", "Pekalongan", "Salatiga", "Tegal"]
+        },
+        {
+            "id": "4",
+            "name": "DI Yogyakarta",
+            "cities": ["Yogyakarta", "Sleman", "Bantul", "Kulon Progo", "Gunungkidul"]
+        },
+        {
+            "id": "5",
+            "name": "Jawa Timur",
+            "cities": ["Surabaya", "Malang", "Batu", "Blitar", "Kediri", "Madiun", "Mojokerto", "Pasuruan", "Probolinggo"]
+        },
+        {
+            "id": "6",
+            "name": "Banten",
+            "cities": ["Tangerang", "Tangerang Selatan", "Serang", "Cilegon"]
+        },
+        {
+            "id": "7",
+            "name": "Bali",
+            "cities": ["Denpasar", "Badung", "Gianyar", "Tabanan"]
+        },
+        {
+            "id": "8",
+            "name": "Sumatera Utara",
+            "cities": ["Medan", "Binjai", "Pematangsiantar", "Tanjungbalai"]
+        },
+        {
+            "id": "9",
+            "name": "Sumatera Barat",
+            "cities": ["Padang", "Bukittinggi", "Payakumbuh"]
+        },
+        {
+            "id": "10",
+            "name": "Sulawesi Selatan",
+            "cities": ["Makassar", "Palopo", "Parepare"]
+        }
+    ]
+}
